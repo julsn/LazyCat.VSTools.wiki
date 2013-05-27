@@ -2,6 +2,8 @@ Welcome to the LazyCat.VSTools wiki!
 
 This tool will help you "Attach to Process" in VS in quick and easy way
 
+### Support: VS 2010 and 2012
+
 ## Installation:
 
 Put content of [runtime folder](https://github.com/julsn/LazyCat.VSTools/tree/master/runtime) to some folder and add this folder to VS add-in folders
