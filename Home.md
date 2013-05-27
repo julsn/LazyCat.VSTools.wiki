@@ -16,6 +16,7 @@ Or put it to some other VS add-in folders
 
 In the AttachTo folder you will find settings.xml
 In this file can configure processes that you want to attach to (see examples in settings.xml)
+
 For every process Menu item will be created (in the Tools menu)
 
 Also for every process VS Command will be registered so you can assign Keyboard shortcut for specific process 
