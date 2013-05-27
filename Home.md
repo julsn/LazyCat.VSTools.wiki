@@ -7,6 +7,7 @@ This tool will help you "Attach to Process" in VS in quick and easy way
 ## Installation:
 
 Put content of [runtime folder](https://github.com/julsn/LazyCat.VSTools/tree/master/runtime) to some folder and add this folder to VS add-in folders
+
 Use VS -> Tools -> Options -> Environment -> Add-in Security -> Add...
 
 Or put it to some other VS add-in folders
